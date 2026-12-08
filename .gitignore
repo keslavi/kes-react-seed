@@ -61,6 +61,7 @@ web_modules/
 
 # Output of 'npm pack'
 *.tgz
+/publish/seed-source.zip
 
 # Yarn Integrity file
 .yarn-integrity

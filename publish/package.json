@@ -1,0 +1,14 @@
+{
+  "name": "kes-react-seed",
+  "version": "1.0.0",
+  "description": "Source archive for the React seed project",
+  "license": "Apache-2.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "archive": "node archive.js"
+  },
+  "files": [
+    "seed-source.zip"
+  ]
+}
