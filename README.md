@@ -26,6 +26,12 @@ leave the terminal running :)
 in a new terminal (if in windows, use command prompt, not bash. it formats output better)
 - npm run test
 
+Run `npm run test:commit` to run the tests once without watch mode. GitHub
+Actions runs this command on pushes and pull requests. The `main` and `dev`
+branches require the `Unit tests` check; repository administrators can bypass
+this protection.
+After `npm install`, Husky also runs the tests before each local commit.
+
 ## mock data
 
 - canonical mock source is in `../server-koa/data/mock`

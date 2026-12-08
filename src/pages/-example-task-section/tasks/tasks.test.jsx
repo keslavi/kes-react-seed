@@ -20,11 +20,10 @@ describe("Tasks Component", () => {
     expect(task1Link).toHaveAttribute("href", "/dev/tasks/1");
     
     // Check that row 1 (ID=1) shows "in progress" status
-    const task1Row = task1Link.closest('tr');
+    const task1Row = task1Link.closest('[role="row"]');
     expect(task1Row).toBeInTheDocument();
     
-    // Get the status cell (4th column) for task ID 1
-    const statusCell = task1Row.querySelector('td:nth-child(4)');
+    const statusCell = within(task1Row).getByRole('gridcell', { name: 'in progress' });
     expect(statusCell).toBeInTheDocument();
     
     // Verify that row 1 shows "in progress" status
